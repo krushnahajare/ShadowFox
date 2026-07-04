@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Krushna Hajare - Third-Year Computer Engineering Student, Full Stack Developer, MERN Stack Developer, AI Developer. View my portfolio, technical projects, education, and achievements.">
+    <meta name="keywords" content="Krushna Hajare, Krushna, Hajare, Portfolio, Computer Engineering, JSPM, JSCOE, Pune, Full Stack Developer, MERN Stack Developer, AI Developer, Robotics, Software Engineer">
+    <meta name="author" content="Krushna Hajare">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krushnahajare.github.io/">
+    <meta property="og:title" content="Krushna Hajare | Portfolio">
+    <meta property="og:description" content="Third-Year Computer Engineering Student & Full Stack Developer passionate about web development, AI, and robotics.">
+    <meta property="og:image" content="assets/profile.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://krushnahajare.github.io/">
+    <meta property="twitter:title" content="Krushna Hajare | Portfolio">
+    <meta property="twitter:description" content="Third-Year Computer Engineering Student & Full Stack Developer passionate about web development, AI, and robotics.">
+    <meta property="twitter:image" content="assets/profile.jpg">
+
+    <title>Krushna Hajare | Premium Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor Glow -->
+    <div id="cursor-glow"></div>
+
+    <!-- Skip to content for accessibility -->
+    <a href="#home" class="skip-link">Skip to main content</a>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Krushna Hajare Home">
+                <span class="logo-text">Krushna <span class="accent-text">Hajare</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#internships" class="nav-link">Internships</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="background-particles">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+                <div class="glow-orb orb-3"></div>
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">Hello, I'm</span>
+                    <h1 class="hero-title">KRUSHNA HAJARE</h1>
+                    <h2 class="hero-subtitle">Third-Year Computer Engineering Student</h2>
+                    
+                    <div class="typewriter-container">
+                        <span class="typewriter-prefix">I am a&nbsp;</span>
+                        <span id="typewriter" class="typewriter-text"></span>
+                        <span class="typewriter-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Third-year Computer Engineering student with strong skills in full-stack web development, AI-based applications, and problem-solving. Experienced in building projects using MERN Stack, Django, Python, and REST APIs, with exposure to cybersecurity and IoT concepts. Seeking opportunities to apply technical knowledge and contribute effectively as a software engineering fresher.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="assets/resume_preview.png" download="Krushna_Hajare_Resume" class="btn btn-primary">
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <i class="fa-solid fa-code"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-solid fa-paper-plane"></i> Contact Me
+                        </a>
+                        <a href="#contact" class="btn btn-accent">
+                            <i class="fa-solid fa-briefcase"></i> Hire Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-container">
+                    <div class="profile-glow-ring"></div>
+                    <div class="profile-image-wrapper">
+                        <img src="assets/profile.jpg" alt="Krushna Hajare Portrait" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info">
+                        <p class="about-lead">I am Krushna Hajare, currently pursuing a Bachelor of Computer Engineering at JSPM's Jayawantrao Sawant College of Engineering, Pune.</p>
+                        <p>I am passionate about software development, artificial intelligence, robotics, cybersecurity, and solving real-world engineering problems.</p>
+                        <p>I enjoy designing scalable web applications, AI-powered systems, and embedded solutions.</p>
+                        <p class="about-highlight">My goal is to become a skilled Software Engineer and contribute to innovative technologies.</p>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Projects Completed+</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Hackathons</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="stat-number" data-target="6">0</div>
+                            <div class="stat-label">Certificates</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="stat-number" data-target="7.67" data-decimal="true">0</div>
+                            <div class="stat-label">CGPA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Learning Path</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Card 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Pursuing</span>
+                            <h3>Bachelor of Computer Engineering</h3>
+                            <h4 class="timeline-institution">JSPM's Jayawantrao Sawant College of Engineering</h4>
+                            <p class="timeline-location"><i class="fa-solid fa-location-dot"></i> Pune, Maharashtra</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">CGPA:</span>
+                                <span class="grade-value">7.67</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2022 - 2023</span>
+                            <h3>HSC (12th Grade)</h3>
+                            <h4 class="timeline-institution">Rupibai Bora New English Higher Secondary School</h4>
+                            <p class="timeline-location"><i class="fa-solid fa-location-dot"></i> Ahmednagar, Maharashtra</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">Percentage:</span>
+                                <span class="grade-value">60%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-building-columns"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2020 - 2021</span>
+                            <h3>SSC (10th Grade)</h3>
+                            <h4 class="timeline-institution">Bhausaheb Firodia High School</h4>
+                            <p class="timeline-location"><i class="fa-solid fa-location-dot"></i> Ahmednagar, Maharashtra</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">Percentage:</span>
+                                <span class="grade-value">69%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Capabilities</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Languages -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Programming Languages</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-java"></i> Java</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-code"></i> C++</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="75"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Frontend</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="95"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-react"></i> React.js</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Backend</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-server"></i> Express.js</span>
+                                <span class="skill-percentage">78%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="78"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-python"></i> Django</span>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="82"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-network-wired"></i> Django REST Framework</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="75"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Tools -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Databases & Tools</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-database"></i> MongoDB</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-table"></i> SQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-terminal"></i> VS Code / XAMPP / Postman</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="90"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Core Concepts -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Core Concepts</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-brain"></i> Data Structures & Algorithms</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-cloud-arrow-down"></i> REST APIs & JWT Auth</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-cubes"></i> OOP & DBMS</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-microchip"></i> Operating Systems</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="75"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skills-category-card glass-card">
+                        <h3>Soft Skills</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-magnifying-glass-chart"></i> Problem Solving</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-bug"></i> Debugging</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="88"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-people-group"></i> Teamwork & Communication</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-clock"></i> Time Management</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg"><div class="progress-bar-fill" data-percentage="80"></div></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Showcase</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-box">
+                            <img src="assets/project1.png" alt="Motion Transfer Robotic Arm using IMU Sensors" class="project-image">
+                            <div class="project-duration">Feb 2026</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Motion Transfer Robotic Arm using IMU Sensors</h3>
+                            <p class="project-desc">
+                                Built a motion-transfer robotic system using IMU sensors to replicate human hand movements in real time. Implemented orientation sensing, motion mapping, and joint angle conversion algorithms using Python. Demonstrated the project at KPIT Sparkle 2026 Grand Finale.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Embedded Systems</span>
+                                <span class="tech-badge">IMU Sensors</span>
+                                <span class="tech-badge">Robotics Kinematics</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/krushnahajare" target="_blank" class="btn btn-card-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="#projects" class="btn btn-card-secondary">
+                                    <i class="fa-solid fa-circle-info"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-box">
+                            <img src="assets/project2.png" alt="SkillSwap Pro – Online Peer-to-Peer Learning Platform" class="project-image">
+                            <div class="project-duration">Apr 2026</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>SkillSwap Pro – Online Peer-to-Peer Learning Platform</h3>
+                            <p class="project-desc">
+                                Developed a peer-to-peer learning platform with authentication, skill exchange, and session scheduling. Built responsive frontend using HTML5, CSS3, JavaScript. Developed backend using PHP and MySQL.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">XAMPP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/krushnahajare" target="_blank" class="btn btn-card-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="#projects" class="btn btn-card-secondary">
+                                    <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-box">
+                            <img src="assets/project3.png" alt="AI Smart Agriculture Platform" class="project-image">
+                            <div class="project-duration">May 2026</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>AI Smart Agriculture Platform</h3>
+                            <p class="project-desc">
+                                Developed a full-stack AI-powered agriculture platform with crop disease detection and e-commerce functionality. Integrated AI workflows for automated crop image analysis. Implemented secure JWT authentication and REST APIs.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">React.js</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">JWT</span>
+                                <span class="tech-badge">REST APIs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/krushnahajare" target="_blank" class="btn btn-card-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="#projects" class="btn btn-card-secondary">
+                                    <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Internships in Timeline) -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Work History</span>
+                    <h2 class="section-title">Experience</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Internship 1 -->
+                    <div class="exp-item glass-card">
+                        <div class="exp-header">
+                            <div class="exp-company-logo"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div class="exp-title-box">
+                                <h3>Tata Cybersecurity Analyst Virtual Internship</h3>
+                                <h4 class="exp-company">Forage</h4>
+                            </div>
+                            <span class="exp-badge">Virtual Internship</span>
+                        </div>
+                        <div class="exp-body">
+                            <p>Gained practical exposure in enterprise cyber defenses. Analyzed security models and developed best practice guides.</p>
+                            <ul class="exp-bullets">
+                                <li><strong>Identity & Access Management (IAM):</strong> Learned configurations, user group policy, role separation, and authentication.</li>
+                                <li><strong>Access Control:</strong> Studied discretionary, mandatory, and role-based access controllers (DAC, MAC, RBAC).</li>
+                                <li><strong>Cybersecurity Best Practices:</strong> Examined risk management frameworks, firewalls, and cryptographic protocols.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Internship 2 -->
+                    <div class="exp-item glass-card">
+                        <div class="exp-header">
+                            <div class="exp-company-logo"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="exp-title-box">
+                                <h3>Deloitte Technology Job Simulation</h3>
+                                <h4 class="exp-company">Forage</h4>
+                            </div>
+                            <span class="exp-badge">Virtual Job Simulation</span>
+                        </div>
+                        <div class="exp-body">
+                            <p>Participated in professional consultant tasks and simulated client deliverables.</p>
+                            <ul class="exp-bullets">
+                                <li><strong>Technology Consulting:</strong> Designed digital transformation architectures for enterprise systems.</li>
+                                <li><strong>Coding Tasks:</strong> Handled software refactoring exercises, code audits, and logic optimizations.</li>
+                                <li><strong>Software Development Workflow:</strong> Experienced Agile practices, ticket updates, documentation, and source management.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Milestones</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>KPIT Sparkle Innovation Challenge 2026 Finalist</h3>
+                        <p>Presented the robotic arm project in the grand finale of India's prestigious national design challenge.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>Smart India Hackathon Participant (2024)</h3>
+                        <p>Collaborated with engineering peers to solve problem statements provided by government ministries.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3>Smart India Hackathon Participant (2025)</h3>
+                        <p>Developed innovative web and IoT architectures for hardware-software integration prompts.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <h3>Pune Agri Hackathon 2026</h3>
+                        <p>Awarded recognition for proposing crop disease detection paradigms using machine learning systems.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>IBM Python Fundamentals</h3>
+                        <p>Certified in advanced Python scripting, data structures, and OOP paradigms.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h3>IBM Enterprise-Grade AI</h3>
+                        <p>Completed workflows involving IBM Watson, large language modeling, and custom AI pipeline integrations.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>MongoDB Certification</h3>
+                        <p>Demonstrated proficiency in NoSQL database structures, aggregation, indices, and schema design.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-star"></i></div>
+                        <h3>HackerRank 3★ C++</h3>
+                        <p>Demonstrated strong logic skills by solving algorithms and data structure challenges in C++.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>IoT Network Specialist</h3>
+                        <p>Accredited specialist for embedded nodes, communication gateways, and telemetry data storage.</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="ach-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Python with AI Certification</h3>
+                        <p>Certified developer for computer vision, image processing, and neural network modeling using Python libraries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section id="internships" class="internships-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Training</span>
+                    <h2 class="section-title">Internships</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="internship-timeline">
+                    <!-- Internship Item 1 -->
+                    <div class="intern-timeline-item">
+                        <div class="intern-dot"></div>
+                        <div class="intern-content glass-card">
+                            <h3>Tata Cybersecurity Analyst Virtual Internship</h3>
+                            <h4 class="intern-provider">Forage</h4>
+                            <p class="intern-duration">Completed 2026</p>
+                            <p class="intern-desc">Analyzed and implemented systems around Identity Access Management, Access Control methods, and cybersecurity defense blueprints.</p>
+                        </div>
+                    </div>
+
+                    <!-- Internship Item 2 -->
+                    <div class="intern-timeline-item">
+                        <div class="intern-dot"></div>
+                        <div class="intern-content glass-card">
+                            <h3>Deloitte Technology Job Simulation</h3>
+                            <h4 class="intern-provider">Forage</h4>
+                            <p class="intern-duration">Completed 2026</p>
+                            <p class="intern-desc">Completed mock consult deliverables including tech analysis consulting, modular code design, and structured developer workflows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Preview Section -->
+        <section id="resume" class="resume-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Document</span>
+                    <h2 class="section-title">Resume</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="resume-wrapper glass-card">
+                    <div class="resume-info-box">
+                        <h3>Krushna Hajare</h3>
+                        <p class="resume-sub">Computer Engineering Student</p>
+                        <p class="resume-summary">
+                            My detailed resume outlines my educational credentials, technical stack, projects, and certifications in full depth. Feel free to view or download the layout for review.
+                        </p>
+                        <div class="resume-cta-buttons">
+                            <a href="assets/resume_preview.png" download="Krushna_Hajare_Resume" class="btn btn-primary">
+                                <i class="fa-solid fa-download"></i> Download Resume
+                            </a>
+                            <a href="assets/resume_preview.png" target="_blank" class="btn btn-outline">
+                                <i class="fa-solid fa-eye"></i> View Resume
+                            </a>
+                        </div>
+                    </div>
+                    <div class="resume-preview-box">
+                        <img src="assets/resume_preview.png" alt="Resume Document Preview" class="resume-preview-img">
+                        <div class="resume-preview-overlay">
+                            <a href="assets/resume_preview.png" target="_blank" class="btn btn-accent"><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom Preview</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info cards -->
+                    <div class="contact-info-container">
+                        <h3>Let's build something together</h3>
+                        <p class="contact-info-desc">If you have opportunities, ideas, or questions, feel free to reach out to me via email or phone. I will respond as soon as possible.</p>
+
+                        <div class="contact-info-list">
+                            <div class="info-item glass-card">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-text">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:8055394227">+91 8055394227</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item glass-card">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:krushnahajare9422@gmail.com">krushnahajare9422@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item glass-card">
+                                <div class="info-icon"><i class="fa-brands fa-linkedin"></i></div>
+                                <div class="info-text">
+                                    <h4>LinkedIn</h4>
+                                    <p><a href="https://www.linkedin.com/in/krushna-hajare-234677293/" target="_blank">krushna-hajare-234677293</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item glass-card">
+                                <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+                                <div class="info-text">
+                                    <h4>GitHub</h4>
+                                    <p><a href="https://github.com/krushnahajare" target="_blank">krushnahajare</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item glass-card">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-text">
+                                    <h4>Location</h4>
+                                    <p>Pune, Maharashtra, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Your Name <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="form-name" placeholder="Enter your name" required>
+                                </div>
+                                <span class="error-msg" id="error-name">Name is required.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Your Email <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="form-email" placeholder="name@example.com" required>
+                                </div>
+                                <span class="error-msg" id="error-email">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-circle-info input-icon"></i>
+                                    <input type="text" id="form-subject" placeholder="What's this regarding?" required>
+                                </div>
+                                <span class="error-msg" id="error-subject">Subject is required.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <textarea id="form-message" placeholder="Type your message here..." rows="5" required></textarea>
+                                </div>
+                                <span class="error-msg" id="error-message">Message cannot be empty.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-spinner"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                            </button>
+                        </form>
+
+                        <!-- Success Animation Overlay -->
+                        <div id="contact-success" class="contact-success-overlay">
+                            <div class="success-content">
+                                <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                                <h3>Thank You!</h3>
+                                <p>Your message has been sent successfully. I will get back to you shortly.</p>
+                                <button type="button" id="success-close" class="btn btn-primary">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Krushna Hajare. All Rights Reserved.</p>
+                <p class="footer-sub">Designed &amp; Developed with <i class="fa-solid fa-heart animate-pulse"></i> by Krushna Hajare</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/krushnahajare" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/krushna-hajare-234677293/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:krushnahajare9422@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
